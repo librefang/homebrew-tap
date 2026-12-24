@@ -1,16 +1,16 @@
 cask "librefang-rc" do
   arch arm: "aarch64", intel: "x64"
 
-  version "26.10.32169"
+  version "26.12.32189"
 
   on_arm do
-    sha256 "d2d58498f7cb7288948b0ac1d5c3396e924a1aa6ad9f90677282094e2cd7d73e"
+    sha256 "e6aa32d068617c1759aacf937043c272b3e515648e2ef762386514cbce3b6c4f"
   end
   on_intel do
-    sha256 "da18de6f9fb99ad0b7a4dec8874574a9706c10ea85aa5e803d0b5429fe368a22"
+    sha256 "b1a4feaa064a901fe83fbb654822e0d25c3deb6cc428027483f6f0fea5f7e0b1"
   end
 
-  url "https://github.com/librefang/librefang/releases/download/v2026.10.16/LibreFang_#{version}_#{arch}.dmg",
+  url "https://github.com/librefang/librefang/releases/download/v2026.12.18/LibreFang_#{version}_#{arch}.dmg",
       verified: "github.com/librefang/librefang/"
   name "LibreFang (rc)"
   desc "Community-Maintained Agent Operating System written in Rust (rc channel)"
